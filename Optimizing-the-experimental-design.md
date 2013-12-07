@@ -1,3 +1,4 @@
+***
 This section describes how to optimize the experimental design with the aim of either estimating model parameters or comparing models of neurobiological/behavioural data. First, we recall the definition of design optimality scores. Then, we suggest on-line extensions to the approach for adapative design strategies.
 
 ### Design optimality scores
@@ -41,4 +42,4 @@ On the upper-left graph, one can see the evolution (over trials) the posterior c
 
 Note that the experiment could have been stopped much before (after about 20 trials), on the basis of the convergence of the design efficiency score:
 
-[[images/optim/optim2.jpg|align=center]]
+[[images/optim/optim2.jpg|align=center|width=500px]]
