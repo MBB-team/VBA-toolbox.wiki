@@ -1,3 +1,4 @@
+***
 This page summarizes the steps required for performing a model inversion with the core VB routines of the toolbox. In brief:
 - one **needs** to define evolution and observation functions, as well as creating the `dim` matlab structure.
 - one **can** provide further information about the model and/or its inversion (e.g. priors).
