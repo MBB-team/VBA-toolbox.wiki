@@ -1,3 +1,4 @@
+***
 This page describes the graphical output of the VBA model inversion.
 In particular, we focus on the example of a [[Q-learning model|Structure-of-VBA's-generative-model]] given observed choices (see `demo_Qlearning.m` or [[this page|Fast-demo:-Q-learning-model]]).
 
