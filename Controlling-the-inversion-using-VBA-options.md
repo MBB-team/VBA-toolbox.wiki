@@ -1,3 +1,4 @@
+***
 Strictly speaking, the main VBA inversion routine (`VBA_NLStateSpaceModel.m`) only requires the specification of evolution/observation functions and the model dimension (see [[this page|VBA-model-inversion-in-4-steps]] for a quick introduction).
 However, optional arguments can be passed to this function, that allow the user to control the inversion. These are reviewed here.
 
