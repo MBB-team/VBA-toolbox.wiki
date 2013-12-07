@@ -1,3 +1,4 @@
+***
 ### Dynamic Causal Modelling of fMRI data
 
 Decomposing the relation existing between cognitive functions and their neurobiological "signature" (the spatio-temporal properties of brain activity) requires an understanding of how information is transmitted through brain networks. The ambition here is to ask questions such as: "what is the nature of the information that region A passes on to region B"? This stems from the notion of functional integration, which views function as an emergent property of brain networks. Dynamic causal modelling –DCM- has been specifically developed to address this question.
@@ -30,7 +31,7 @@ These models are inspired from statistical physics approaches based upon the not
 
 At this macroscopic scale, neural states like mean membrane depolarisation can be regarded as a continuum or field, which is a function of space and time. The spatiotemporal dynamics of neural fields essentially depend on how local ensembles influence each other, through connectivity kernels. The latter quantify the amount of anatomical connections as a function of physical distance between any two points on the field. We refer the interested reader to the demonstration script `demo_2DneuralField.m`.
 
-[[images/tabs/nf1.jpg|align=center]]
+[[images/tabs/nf1.jpg|align=center|width=600px]]
 
 ### Spiking neuron models
 
