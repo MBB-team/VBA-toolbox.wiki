@@ -1,3 +1,4 @@
+***
 The VBA toolbox contains a few behavioural/cognitive models, which can be used to interpret experimental data in the context of perception, learning and/or decision making studies.
 Below, we give a few examples of such models. We briefly expose the main theoretical and experimental issues, and point to the relevant functions of the VBA toolbox (demonstration scripts, evolution/observation functions, etc...).
 
