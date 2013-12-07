@@ -55,7 +55,7 @@ options.isYout(1,1) = 1
 ```
 forces VBA to ignore the first time sample of the first dimension of `y`.
 
-NB: advanced users may use these optional arguments to control the inversion (see [this page](https://code.google.com/p/mbb-vb-toolbox/wiki/VBA_options) for an exhaustive list of  options).
+NB: advanced users may use these optional arguments to control the inversion (see [[this page|Controlling-the-inversion-using-VBA-options]] for an exhaustive list of options).
 
 ### Step 3 : Defining priors
 
