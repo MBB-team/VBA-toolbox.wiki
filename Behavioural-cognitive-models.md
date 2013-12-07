@@ -11,7 +11,7 @@ A classical example of such models is the so-called "Q-learning" model, whose ma
 - a learning rate. This (evolution) parameter controls the impact of prediction error onto the value update. Note that one may want o ask whether the learning rate depends upon experimental factors (pathological condition, gain/loss domains, etc...)
 - a behavioural temperature. This (observation) parameter controls the amount of noise there is in peoples' choices. Note that such noise is not only related to exploration: model residuals are also captured by the behavioural temperature.
 
-A demonstration script for Q-learning (`demo_Qlearning.m`) is described [[here|]].
+A demonstration script for Q-learning (`demo_Qlearning.m`) is described [[here|Fast-demo:-Q-learning-model]].
 
 ### Bayesian learning models
 
