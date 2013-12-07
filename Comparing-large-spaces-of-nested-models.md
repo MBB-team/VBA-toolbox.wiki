@@ -1,3 +1,4 @@
+***
 Bayesian model selection (BMS) allows one to compare any set of models, provided the experimental data is the same. In particular, one may want to compare models that differ in terms of whether or not a given parameter is zero. One would say that these models are "nested", i.e. the "reduced" model obtains from the "full" model by setting the prior mean and variance of the corresponding parameter to zero. This is the BMS equivalent to classical significance testing (c.f. F-test), where the "null" is simply the "reduced" model.
 
 Interestingly, one can show that the Bayes factor of nested models can be simply derived from the prior and posterior densities of the "full" model, as follows:
