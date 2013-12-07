@@ -17,7 +17,7 @@ One usually complements Q-learning with a softmax decision rule, i.e. an equatio
 where <img src="http://latex.codecogs.com/gif.latex?\beta%.png"/> is the (unknown) inverse temperature.
 
 
-Given a series of experienced reward <img src="http://latex.codecogs.com/gif.latex?r_{t}%.png"/> at each trial, these equations can be used to predict the choices of the subject. Fitting the above Q-learning model to behavioural data means finding estimates of the learning rate <img src="http://latex.codecogs.com/gif.latex?\alpha%.png"/>, the inverse temperature <img src="http://latex.codecogs.com/gif.latex?\beta%.png"/>, and the initial values <img src="http://latex.codecogs.com/gif.latex?Q_{0}%.png"/> that best explains the observed choices (see [this page](https://code.google.com/p/mbb-vb-toolbox/wiki/demo) for a demonstration).
+Given a series of experienced reward <img src="http://latex.codecogs.com/gif.latex?r_{t}%.png"/> at each trial, these equations can be used to predict the choices of the subject. Fitting the above Q-learning model to behavioural data means finding estimates of the learning rate <img src="http://latex.codecogs.com/gif.latex?\alpha%.png"/>, the inverse temperature <img src="http://latex.codecogs.com/gif.latex?\beta%.png"/>, and the initial values <img src="http://latex.codecogs.com/gif.latex?Q_{0}%.png"/> that best explains the observed choices (see [[this page|Fast-demo:-Q-learning-model]] for a demonstration).
 
 In fact, although they are not general enough to capture the range of models that the toolbox can deal with, these equations convey the basic structure of models of learning and decision making. This is because:
 - any form of **learning** (including probabilistic - bayesian - belief update), can be written as an **evolution equation**, similar in form to the first equation above
@@ -25,9 +25,6 @@ In fact, although they are not general enough to capture the range of models tha
 
 More generally, most computational models for neurobiological and behavioural data share the above structure (evolution and/or observation mappings), which captures the response of relevant states (e.g. neural activity, beliefs and preferences, etc...) to experimentally controlled inputs. 
 We will now describe the general structure of these models in finer details.
-
-
-
 
 ## Nonlinear state-space models
 
@@ -59,17 +56,18 @@ where <img src="http://latex.codecogs.com/gif.latex?\eta_t%.png"/> is supposed t
 
 where <img src="http://latex.codecogs.com/gif.latex?\epsilon_t%.png"/> is iid Gaussian, with mean zero and precision <img src="http://latex.codecogs.com/gif.latex?\sigma%.png"/>. In any case, the observation mapping <img src="http://latex.codecogs.com/gif.latex?g%.png"/> specifies the likelihood data <img src="http://latex.codecogs.com/gif.latex?p(y_t|x_t,u_t,\phi,m)%.png"/>. In the example above, the likelihood of observed choices was given by the softmax mapping (categorical data).
 
-
 The following figure summarizes the model structure:
 
-[The plate denotes repetitions over time or trials. Nodes represent variables. Gray nodes represent variables that are known by the experimenter (observed data and controlled inputs). White nodes represent unknown variables (hidden states and parameters of the model). Arrows represent causal dependencies between the variables. 
+[[images/graph_models.png|align=center]]
+
+The plate denotes repetitions over time or trials. Nodes represent variables. Gray nodes represent variables that are known by the experimenter (observed data and controlled inputs). White nodes represent unknown variables (hidden states and parameters of the model). Arrows represent causal dependencies between the variables. 
 
 One may have to deal with deterministic systems (<img src="http://latex.codecogs.com/gif.latex?\eta=0%.png"/>). In this case, the trajectory of hidden states <img src="http://latex.codecogs.com/gif.latex?x%.png"/> through time is controlled by the inputs <img src="http://latex.codecogs.com/gif.latex?u%.png"/>, the evolution parameters <img src="http://latex.codecogs.com/gif.latex?\theta%.png"/> and the initial conditions <img src="http://latex.codecogs.com/gif.latex?x_0%.png"/>.
 
 Note that the above class of generative models encompasses static models, i.e. models without hidden states (nor evolution parameters): 
 
 
-[http://mbb-vb-toolbox.googlecode.com/svn/wiki/images/graph_static_models.png](http://mbb-vb-toolbox.googlecode.com/svn/wiki/images/graph_models.png])
+[[images/graph_static_models.png|align=center]]
 
 This simpler structure is closer to decision making models, whereby subject do not engage in learning (e.g., inter-temporal choices).
 
