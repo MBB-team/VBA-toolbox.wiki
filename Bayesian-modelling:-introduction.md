@@ -1,5 +1,5 @@
+***
 This section rehearses the basics of probabilistic modelling of experimental data.
-
 
 ### Derivation of the likelihood function
 
