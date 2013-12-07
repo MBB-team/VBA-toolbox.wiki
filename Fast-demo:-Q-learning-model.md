@@ -1,3 +1,4 @@
+***
 Below, we copied and pasted the content and graphical output of a demonstration script (`demo_Qlearning.m`) that replicates a typical learning study in behavioural economics and/or experimental psychology.
 The task is the so-called two-armed bandit problem, which captures the essence of operant learning. The demo uses the so-called [[Q-learning model|Structure-of-VBA's-generative-model]], which predicts how people change their behavioural response according to the consequences of their actions (e.g., reward/punishment feedback).
 
