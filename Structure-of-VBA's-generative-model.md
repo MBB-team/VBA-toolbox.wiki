@@ -1,5 +1,5 @@
+***
 This section exposes the structure of generative models that underpin VBA data analysis.
-
 
 ## Example: Q-learning model
 
