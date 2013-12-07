@@ -16,7 +16,7 @@ In addition, wrappers for behavioural data analysis, in the context of experimen
 
 #### Getting Started
 This section provides some practical guidance to adapt the VB toolbox to the specifics of users' intended data analysis.
-- [[A quick demo of the toolbox|Fast-demo:-Q-learning-model]]
+- [[A fast demo of the toolbox|Fast-demo:-Q-learning-model]]
 - [[VBA-model-inversion-in-4-steps]]
 - [[VBA-graphical-output]]
 
