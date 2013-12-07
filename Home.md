@@ -1,3 +1,6 @@
+
+***
+
 #### Brief overview
 The core toolbox contains code that can be used for:
 - model-based data analysis
