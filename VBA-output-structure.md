@@ -1,3 +1,4 @@
+***
 As can be seen on [[this page|VBA-graphical-output]], VBA provides users with many outputs, including inversion results (e.g. parameters' estimates) and diagnostics (e.g., residuals auto-correlation function).
 
 Below, we describe in more details VBA's main output arguments.
