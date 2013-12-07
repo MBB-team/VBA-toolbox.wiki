@@ -1,3 +1,4 @@
+***
 Typically, the likelihood function contains high-order interaction terms between subsets of the unknown model parameters ϑ (e.g., because of nonlinearities in the observation function g). This implies that the high-dimensional integrals required for Bayesian parameter estimation and model comparison cannot be evaluated analytically. Also, it might be computationally very costly to evaluate them using numerical brute force or Monte-Carlo sampling schemes. This motivates the use of **variational approaches to approximate bayesian inference** (Beal, 2003). In brief, **variational Bayes** (VB) is an iterative scheme that indirectly optimizes an approximation to both the model evidence p(y|m) and the posterior density p(ϑ|y,m). The key trick is to decompose the log model evidence into:
 
 <img src="http://latex.codecogs.com/gif.latex?ln\:p(y|m)=F(q)+D_{KL} (q(\vartheta);p(\vartheta|y,m))%.png"/>
@@ -16,7 +17,7 @@ form of q, rendering q an approximate posterior density over model parameters an
 
 where I have used a bi-partition of the parameter space (ϑ={ϑ<sub>1</sub>,ϑ<sub>2</sub>}) and the right-hand term of Equation can be broken down into a weighted sum of the moments of the distribution q(ϑ<sub>2</sub>). The equation above can be generalized to any arbitrary mean-field partition and captures the essence of the variational Bayesian approach. The resulting VB algorithm is amenable to analytical treatment (the free energy optimization is made with respect to the moments of the marginal densities), which makes it generic, quick and efficient.
 
-[[images/VBA/vb1.jpg]]
+[[images/VBA/vb1.jpg|width=600px|align=center]]
 
 
 In addition to the mean-field trick, VBA relies upon a further parametric approximation, which essentially consists in summarizing the marginal posterior by their two first-order moments (mean and variance). This effectively means performing a local gaussian approximation.
