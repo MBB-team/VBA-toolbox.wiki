@@ -1,3 +1,4 @@
+***
 Here, we address the problem of Bayesian model selection (BMS) at the group level. First of all, note that one could perform such analysis under two qualitatively distinct assumptions:
 - **fixed-effect analysis (FFX)**: a single model best describes all subjects
 - **random-effect analysis (RFX)**: models are treated as random effects that could differ between subjects, with an unknown population distribution (described in terms of model frequencies/proportions).
@@ -44,7 +45,7 @@ EP = out.ep;
 ```
 The graphical output of `VBA_groupBMC.m` is appended below (with random log-evidences, with `K=4` and `n=16`):
 
-[[images/bms/rfxbms2.jpg|align=center]]
+[[images/bms/rfxbms2.jpg|align=center|width=600px]]
 
 > **Upper-left panel**: log-evidences (y-axis) over each model (x-axis). NB: Each line/colour identifies one subjects within the group. **Middle-left panel**: exceedance probabilities (y-axis) over models (x-axis). **Lower-left panel**: RFX free energy (y-axis) over VB iterations (x-axis). NB: the log-evidence (+/- 3) of the FFX (resp., "null") model is shown in blue (resp. red) for comparison purposes. NB: here, the observed log-evidence are better explained by chance than by the RFX generative model (cf. simulated random log-evidences)! **Upper-right panel**: model attributions (subjects' labels), in terms of the posterior probability (colour code) of each model (x-axis) to best explain each subject (y-axis). **Middle-right panel**: estimated model frequencies (y-axis) over models (x-axis). NB: the red line shows the "null" frequency profile over models.
 
@@ -59,7 +60,7 @@ ff = out.families.Ef;
 fep = out.families.ep;
 ```
 
-[[images/bms/rfxbms3.jpg|align=center]]
+[[images/bms/rfxbms3.jpg|align=center|width=600px]]
 
 > (Same format as before). NB: in the lower-left panel, one can also eyeball the "family null" log-evidence (here, it is confounded with the above "model null"). **Lower-right panel**: model space partition and estimated frequencies (y-axis) over families (x-axis).
 
