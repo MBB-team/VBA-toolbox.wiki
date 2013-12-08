@@ -53,7 +53,7 @@ The critical thing to note is that the model evidence is not a simple measure of
 
 In brief, the model evidence is nothing else than the data likelihood, given any model. Bayes' rule can then be used to perform inference on models, by deriving the posterior distribution over models, i.e.:
 
-<img src="http://latex.codecogs.com/gif.latex?p(m|y)=\frac{p(y|m)p(m)}{p(y)}%.png"/>
+<img src="http://latex.codecogs.com/gif.latex?p(m|y)=frac{p(y|m)p(m)}{p(y)}%.png"/>
 
 where p(y) is the probability of data given all possible models 
 
