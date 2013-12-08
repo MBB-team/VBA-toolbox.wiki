@@ -44,7 +44,7 @@ However, this (asymptotic) equivalence does not hold for model comparison. This 
 
 According to the Neyman-Pearson lemma, the most powerful test to compare such two hypotheses or models is the likelihood-ratio test, i.e.:
 
-<img src="http://latex.codecogs.com/gif.latex?\frac{p(y|m_1)}{p(y|m_2)} >K%.png"/>
+<img src="http://latex.codecogs.com/gif.latex?\frac{p(y|m_1)}{p(y|m_2)}\textgreater K%.png"/>
 
 where K is set to satisfy a controlled statistical risk.
 This motivates the use of model evidences to perform statistical testing (e.g. testing the null) within a Bayesian framework. In fact, the quantity above is known as the 'Bayes factor', and is used whenever one wants to select between two models. More generally, the comparison of more than two models can be based upon their model evidence, which quantifies the plausibility of the data under any model.
@@ -53,7 +53,7 @@ The critical thing to note is that the model evidence is not a simple measure of
 
 In brief, the model evidence is nothing else than the data likelihood, given any model. Bayes' rule can then be used to perform inference on models, by deriving the posterior distribution over models, i.e.:
 
-<img src="http://latex.codecogs.com/gif.latex?p(m|y)=frac{p(y|m)p(m)}{p(y)}%.png"/>
+<img src="http://latex.codecogs.com/gif.latex?p(m|y)=\frac{p(y|m)p(m)}{p(y)}%.png"/>
 
 where p(y) is the probability of data given all possible models 
 
