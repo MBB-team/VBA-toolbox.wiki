@@ -3,6 +3,7 @@
 - [[VBA-model-inversion-in-4-steps]]
 - [[VBA-graphical-output]]
 
+***
 **Model Inversion**
 - [[Bayes' basics|Bayesian-modelling:-introduction]]
 - [[Variational Bayes|The-variational-Bayesian-approach]]
@@ -10,11 +11,13 @@
 - [[VBA: inversion options|Controlling-the-inversion-using-VBA-options]]
 - [[VBA: results and diagnostics|VBA-output-structure]]
 
+***
 **Examples of models**
 - [[Behavioural/cognitive models|Behavioural-cognitive-models]]
 - [[Neurobiological models]]
 - [[Miscellaneous models]]
 
+***
 **Advanced issues**
 - [[Large model spaces|Comparing large spaces of nested models]]
 - [[Group-level model selection|BMS-for-group-studies]]
