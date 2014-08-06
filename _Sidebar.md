@@ -1,4 +1,4 @@
-**Getting Started**
+### Getting Started
 - [[A fast demo of the toolbox|Fast-demo:-Q-learning-model]]
 - [[VBA-model-inversion-in-4-steps]]
 - [[VBA-graphical-output]]
