@@ -23,7 +23,10 @@ Let us eyeball the graphical output of the function `GLM_contrast.m`:
 
 ### Mediation analysis
 Mediation analysis is a family of methods designed to extract information about the causal mechanisms by which a predictor affects an outcome (through some "mediator" variable). Mediation is at the heart of many classic and emerging theoretical paradigms within psychology. In particular, one may wish to ask whether activity witin a particular brain region mediates the impact of some experimental manipulation (stimuli and/or task instructions) onto measured behavioural outcomes (e.g., memory retrieval, explicit choices, subjective ratings, etc...). 
-VBA offers a way to investigate simple mediated effects, using the function `mediationAnalysis0.m`. See also the demonstration script `demo_mediation.m`.
+VBA offers a way to investigate simple mediated effects, using the function `mediationAnalysis0.m`. This function computes the Sobel test, which essentially provides classical significance testing on the indirect path connecting the predictor (or independent variable) and the outcome (or dependent variable). See also the demonstration script `demo_mediation.m`:
+
+[[images/mediation.jpg|align=center|width=600px]]
+
 
 ### Binary data classification
 Strictly speaking, VBa's default generative model copes with continuous data, for which there is a natural distance metric. Now if the data is categorical, there is no such natural metric, and one has to resort to probability distributions dealing with discrete events. For example, binary data can be treated as binomial (Bernouilli) samples, whose sufficient statistic (first-order moment) is given by the observation function. An interesting application is binary data classification. In the linear case, the observation mapping reduces to a linear mixture of explanatory variables (i.e. features) passed through a sigmoid mapping. In this case, VBA's objective is to estimate feature weights that generalize over trials. The script `demo_bin.m` exemplifies such procedure, and demonstrates the relation between classical cross-validation approaches and Bayesian model comparison. See also the demonstration script `demo_logistic.m`.
